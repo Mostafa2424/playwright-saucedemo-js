@@ -16,13 +16,7 @@ npm install
 npx playwright install
 ```
 
-Create a `.env` file in the project root:
-
-```env
-SAUCE_USERNAME=standard_user
-PASSWORD=secret_sauce
-BASE_URL=https://www.saucedemo.com
-```
+The committed `.env.example` contains public SauceDemo sample values for demonstration only. Copy it to `.env` in the project root for local runs. Do not put private credentials in `.env.example`; `.env` is ignored by Git. For GitHub Actions, configure `SAUCE_USERNAME`, `PASSWORD`, and `BASE_URL` as repository secrets.
 
 Use `SAUCE_USERNAME` rather than `USERNAME`, since Windows may already define an environment variable named `USERNAME`.
 
